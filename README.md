@@ -1,0 +1,61 @@
+<img src=".claude-plugin/icon.png" width="88" alt="An orange clothes hanger">
+
+# fitting-room
+
+**Try designs on your own site before you pick one.** A skill for Claude Code.
+
+You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Reply with a number and the rest disappears.
+
+![Four working versions of one contact page: a fill-in-the-blanks email, overlapping work days, a giant email address and a game of Pong](assets/demo.gif)
+
+*Four real versions of the contact page on [nozel.me](https://nozel.me), made this way.*
+
+## Install
+
+Inside Claude Code:
+
+```
+/plugin marketplace add Aymane-dihaj/fitting-room
+/plugin install fitting-room@fitting-room
+```
+
+<details>
+<summary>Or copy it by hand</summary>
+
+```sh
+git clone https://github.com/Aymane-dihaj/fitting-room
+cp -r fitting-room/skills/fitting-room ~/.claude/skills/
+```
+
+</details>
+
+## Use it
+
+Start your dev server and ask in your own words:
+
+- "Give me options for the contact page"
+- "Show me different navbar styles so I can choose"
+- "This hero isn't creative, try a few versions"
+
+Then answer like you would in a shop:
+
+| You say | Claude does |
+|---|---|
+| `2` | Keeps the second one and deletes the others, along with the switcher |
+| `1 + 2` | Combines them |
+| `2, but calmer` | Keeps it and adjusts it |
+| `none` | Comes back with new ideas, not the same ones restyled |
+
+## What to expect
+
+- **Different ideas**, not one idea in four colours.
+- **Your site**, with your fonts, components and content.
+- **Working versions.** Buttons click, fields type, and Claude tries each one at desktop and phone width first.
+- **An opinion.** Claude says which one it would ship and why.
+- **No leftovers.** It cleans up after you choose, and commits only when you ask.
+
+The included [switcher](skills/fitting-room/Switcher.jsx) is one React file with no dependencies. It remembers your choice when the page reloads and never shows in production. Not using React? The skill tells Claude to write the same thing for your framework.
+
+## License
+
+MIT. Made by [Nozel](https://nozel.me).

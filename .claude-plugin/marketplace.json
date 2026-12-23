@@ -1,0 +1,15 @@
+{
+  "name": "fitting-room",
+  "description": "Try working UI designs on your real page, pick one, and the rest is deleted.",
+  "owner": {
+    "name": "Nozel",
+    "url": "https://nozel.me"
+  },
+  "plugins": [
+    {
+      "name": "fitting-room",
+      "source": "./",
+      "description": "Try working UI designs on your real page, pick one, and the rest is deleted."
+    }
+  ]
+}
