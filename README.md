@@ -6,9 +6,9 @@
 
 You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Pick one right there, add a note if you like, and the rest disappears.
 
-![Four working versions of one contact page: a fill-in-the-blanks email, overlapping work days, a giant email address and a game of Pong](assets/demo.gif)
+[![A 25-second demo: four hero backgrounds, then four contact pages, tried on the page with a switcher. One is picked with the note "Make it orange" and the rest disappear.](assets/demo.webp)](https://github.com/Aymane-dihaj/fitting-room/blob/main/assets/demo.mp4)
 
-*Four real versions of the contact page on [nozel.me](https://nozel.me), made this way.*
+**[▶ Watch it with sound](https://github.com/Aymane-dihaj/fitting-room/blob/main/assets/demo.mp4)** (25 seconds)
 
 ## Install
 
@@ -63,3 +63,5 @@ Your pick goes to a [small script](skills/fitting-room/wait-for-pick.mjs) that r
 ## License
 
 MIT. Made by [Nozel](https://nozel.me).
+
+Music in the video: Sascha Ende, [ende.app](https://ende.app), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
