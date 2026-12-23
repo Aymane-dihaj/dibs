@@ -1,15 +1,15 @@
 {
-  "name": "fitting-room",
-  "description": "Try working UI designs on your real page, pick one, and the rest is deleted.",
+  "name": "dibs",
+  "description": "Try working UI designs on your real page, call dibs on one, and the rest is deleted.",
   "owner": {
     "name": "Nozel",
     "url": "https://nozel.me"
   },
   "plugins": [
     {
-      "name": "fitting-room",
+      "name": "dibs",
       "source": "./",
-      "description": "Try working UI designs on your real page, pick one, and the rest is deleted."
+      "description": "Try working UI designs on your real page, call dibs on one, and the rest is deleted."
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "name": "fitting-room",
-  "version": "1.1.0",
-  "description": "Try working UI designs on your real page, pick one, and the rest is deleted.",
+  "name": "dibs",
+  "version": "1.2.0",
+  "description": "Try working UI designs on your real page, call dibs on one, and the rest is deleted.",
   "author": {
     "name": "Nozel",
     "url": "https://nozel.me"
   },
-  "homepage": "https://github.com/Aymane-dihaj/fitting-room",
+  "homepage": "https://github.com/Aymane-dihaj/dibs",
   "license": "MIT",
   "keywords": [
     "ui",

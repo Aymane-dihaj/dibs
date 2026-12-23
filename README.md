@@ -1,30 +1,30 @@
 <img src=".claude-plugin/icon.png" width="88" alt="An orange clothes hanger">
 
-# fitting-room
+# dibs
 
-**Try designs on your own site before you pick one.** A skill for Claude Code.
+**Try designs on your own site. Call dibs on one.** A skill for Claude Code.
 
-You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Pick one right there, add a note if you like, and the rest disappears.
+You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Call dibs on one right there, add a note if you like, and the rest disappears.
 
-[![A 25-second demo: four hero backgrounds, then four contact pages, tried on the page with a switcher. One is picked with the note "Make it orange" and the rest disappear.](assets/demo.webp)](https://cdn.jsdelivr.net/gh/Aymane-dihaj/fitting-room@main/assets/demo.mp4)
+[![A 25-second demo: four hero backgrounds, then four contact pages, tried on the page with a switcher. One is picked with the note "Make it orange" and the rest disappear.](assets/demo.webp)](https://cdn.jsdelivr.net/gh/Aymane-dihaj/dibs@main/assets/demo.mp4)
 
-**[▶ Watch it with sound](https://cdn.jsdelivr.net/gh/Aymane-dihaj/fitting-room@main/assets/demo.mp4)** (25 seconds)
+**[▶ Watch it with sound](https://cdn.jsdelivr.net/gh/Aymane-dihaj/dibs@main/assets/demo.mp4)** (25 seconds)
 
 ## Install
 
 Inside Claude Code:
 
 ```
-/plugin marketplace add Aymane-dihaj/fitting-room
-/plugin install fitting-room@fitting-room
+/plugin marketplace add Aymane-dihaj/dibs
+/plugin install dibs@dibs
 ```
 
 <details>
 <summary>Or copy it by hand</summary>
 
 ```sh
-git clone https://github.com/Aymane-dihaj/fitting-room
-cp -r fitting-room/skills/fitting-room ~/.claude/skills/
+git clone https://github.com/Aymane-dihaj/dibs
+cp -r dibs/skills/dibs ~/.claude/skills/
 ```
 
 </details>
@@ -56,9 +56,9 @@ Prefer the chat? Answer like you would in a shop:
 - **An opinion.** Claude says which one it would ship and why.
 - **No leftovers.** It cleans up after you choose, and commits only when you ask.
 
-The included [switcher](skills/fitting-room/Switcher.jsx) is one React file with no other dependencies. It remembers your choice when the page reloads and never shows in production. Not using React? The skill tells Claude to write the same thing for your framework.
+The included [switcher](skills/dibs/Switcher.jsx) is one React file with no other dependencies. It remembers your choice when the page reloads and never shows in production. Not using React? The skill tells Claude to write the same thing for your framework.
 
-Your pick goes to a [small script](skills/fitting-room/wait-for-pick.mjs) that runs only while Claude is waiting. It listens on your own computer, accepts picks only from pages served there, and stops after one.
+Your pick goes to a [small script](skills/dibs/wait-for-pick.mjs) that runs only while Claude is waiting. It listens on your own computer, accepts picks only from pages served there, and stops after one.
 
 ## License
 

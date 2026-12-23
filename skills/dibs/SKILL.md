@@ -1,9 +1,9 @@
 ---
-name: fitting-room
+name: dibs
 description: Use when the user wants to choose between UI or UX designs, or asks for a creative rework with no fixed direction. Triggers include "give me options", "with options as usual", "show me different styles", "I want to choose", "like we did before", "I don't like this section, make it creative", "try a few versions", "let me try them on", of a page, section, hero, navbar, card, border, background, animation or interaction. Not for small fixes or a design the user has already specified.
 ---
 
-# Fitting room
+# Dibs
 
 Build every option for real, inside the running project, with a small switcher on the page. The user flips between them in their own browser, picks one there, and everything else is deleted.
 
