@@ -6,9 +6,9 @@
 
 You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Pick one right there, add a note if you like, and the rest disappears.
 
-[![A 25-second demo: four hero backgrounds, then four contact pages, tried on the page with a switcher. One is picked with the note "Make it orange" and the rest disappear.](assets/demo.webp)](https://github.com/Aymane-dihaj/fitting-room/blob/main/assets/demo.mp4)
+[![A 25-second demo: four hero backgrounds, then four contact pages, tried on the page with a switcher. One is picked with the note "Make it orange" and the rest disappear.](assets/demo.webp)](https://cdn.jsdelivr.net/gh/Aymane-dihaj/fitting-room@main/assets/demo.mp4)
 
-**[▶ Watch it with sound](https://github.com/Aymane-dihaj/fitting-room/blob/main/assets/demo.mp4)** (25 seconds)
+**[▶ Watch it with sound](https://cdn.jsdelivr.net/gh/Aymane-dihaj/fitting-room@main/assets/demo.mp4)** (25 seconds)
 
 ## Install
 
