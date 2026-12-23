@@ -4,7 +4,7 @@
 
 **Try designs on your own site before you pick one.** A skill for Claude Code.
 
-You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Reply with a number and the rest disappears.
+You wouldn't buy a jacket from a description of it. So don't choose a design from a mock-up in a chat window. Say "I don't like this page, give me options", and Claude builds 3 or 4 working versions inside your project, with a switcher to flip between them. Pick one right there, add a note if you like, and the rest disappears.
 
 ![Four working versions of one contact page: a fill-in-the-blanks email, overlapping work days, a giant email address and a game of Pong](assets/demo.gif)
 
@@ -37,7 +37,9 @@ Start your dev server and ask in your own words:
 - "Show me different navbar styles so I can choose"
 - "This hero isn't creative, try a few versions"
 
-Then answer like you would in a shop:
+Flip through the versions on your page. When you like one, press **Use this**, write what you'd change if anything, and send it. Claude picks it up from there, so you never leave the browser.
+
+Prefer the chat? Answer like you would in a shop:
 
 | You say | Claude does |
 |---|---|
@@ -49,12 +51,14 @@ Then answer like you would in a shop:
 ## What to expect
 
 - **Different ideas**, not one idea in four colours.
-- **Your site**, with your fonts, components and content.
+- **Your site**, with your fonts, components and content. The switcher takes your colours and font too, in light and dark mode.
 - **Working versions.** Buttons click, fields type, and Claude tries each one at desktop and phone width first.
 - **An opinion.** Claude says which one it would ship and why.
 - **No leftovers.** It cleans up after you choose, and commits only when you ask.
 
-The included [switcher](skills/fitting-room/Switcher.jsx) is one React file with no dependencies. It remembers your choice when the page reloads and never shows in production. Not using React? The skill tells Claude to write the same thing for your framework.
+The included [switcher](skills/fitting-room/Switcher.jsx) is one React file with no other dependencies. It remembers your choice when the page reloads and never shows in production. Not using React? The skill tells Claude to write the same thing for your framework.
+
+Your pick goes to a [small script](skills/fitting-room/wait-for-pick.mjs) that runs only while Claude is waiting. It listens on your own computer, accepts picks only from pages served there, and stops after one.
 
 ## License
 
